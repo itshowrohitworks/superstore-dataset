@@ -27,7 +27,7 @@ HAVING SUM(profit) < 0;
 SELECT month as "Month",SUM(sales) as "Total Sales"
 FROM superstore
 GROUP BY month
-ORDER BY month;
+ORDER BY month ASC;
 
 ------------------------------------------------------------------
 
@@ -61,3 +61,10 @@ SELECT customerid,COUNT(orderid) as "total_orders"
 FROM superstore
 GROUP BY customerid
 HAVING COUNT(orderid) > 1;
+
+------------------------------------------------------------------
+
+-- 9. Sales by Region
+SELECT region as "Region",SUM(sales) as "total_sales"
+FROM superstore
+GROUP BY region;
