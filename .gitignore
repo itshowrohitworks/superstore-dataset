@@ -6,7 +6,7 @@ __pycache__/
 # Data 
 data/
 pbreport/
-
+.vscode/
 # C extensions
 *.so
 
