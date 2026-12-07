@@ -9,7 +9,7 @@ LIMIT 10;
 ------------------------------------------------------------------
 
 -- 2. Profit by Region:
-SELECT region as "Region",SUM(profit) as "Total Profit"
+SELECT region as "Region",ROUND(SUM(profit)::numeric,2) as "Total Profit"
 FROM superstore
 GROUP BY region;
 
